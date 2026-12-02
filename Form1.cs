@@ -1,14 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.IO;
-using System.Globalization;
-using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using Microsoft.Data.SqlClient;
 using System.Windows.Forms;
 using System.Windows.Forms.DataVisualization.Charting;
 
@@ -108,13 +103,6 @@ namespace tkosatkina_assignment3_4_part2
             
         }
 
-        private void buttonLoadData_Click(object sender, EventArgs e)
-        {
-            LoadData();
-            ShowSummary();
-            ShowChart();
-        }
-
         private void ShowChart()
         {
             GetMonthlyRevenue();
@@ -167,6 +155,13 @@ namespace tkosatkina_assignment3_4_part2
             // configure grid lines
             area.AxisY.MajorGrid.LineColor = Color.Silver;
             area.AxisX.MajorGrid.Enabled = false;
+        }
+
+        private void buttonLoadData_Click(object sender, EventArgs e)
+        {
+            LoadData();
+            ShowSummary();
+            ShowChart();
         }
 
         private void buttonExit_Click(object sender, EventArgs e)
